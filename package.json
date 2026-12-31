@@ -1,0 +1,8 @@
+{
+  "name": "anuncios",
+  "private": true,
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "playwright": "1.63.0"
+  }
+}
